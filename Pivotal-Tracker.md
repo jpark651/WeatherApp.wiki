@@ -1,1 +1,1 @@
-The user stories for this project is maintained using the online tool PivotalTracker.
+The user stories for this project are maintained using the online agile management tool PivotalTracker.
