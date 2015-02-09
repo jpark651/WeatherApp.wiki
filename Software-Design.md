@@ -1,4 +1,4 @@
-# The UML Diagram for Team 19's Project
+## The UML Diagram for Team 19's Project
 
 Screenshot of our UML Diagram
 
