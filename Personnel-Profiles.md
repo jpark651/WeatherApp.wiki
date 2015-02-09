@@ -1,5 +1,8 @@
 ## Andy Wilmot
-Some info
+4th Year - Major in Scientific Computing and Numerical Methods
+         - Minor in Computer Science
+Experienced in C, C++, Java, SQL, Unix
+Interests: Guitar, Golf, Skiing
 
 ## Jannie On
 Some info
