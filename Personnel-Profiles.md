@@ -1,5 +1,7 @@
-Insert bio
 
+# Person Name
+Person Info
+More Info
+Yay
 
-Scott Mackie
-Compsci student
+# Person Two Name
