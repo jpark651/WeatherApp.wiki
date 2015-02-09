@@ -7,9 +7,6 @@ Some info
 ## Zaihong Long
 Some info
 
-## Jannie On
-Some info
-
 ## Jon Parker
 Some info
 
