@@ -8,7 +8,8 @@ Interests: Guitar, Golf, Skiing
 Some info
 
 ## Zaihong Long
-Some info
+
+Zaihong is currently a second year student studying computer science at Western. He has a comprehensive background in both Java and mobile application development. He loves to play basketball during his free time and religiously believes in the motto, "Ball is Life".
 
 ## Jon Parker
 Some info
