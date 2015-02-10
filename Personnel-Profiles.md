@@ -19,4 +19,4 @@ Some info
 * Interests: Guitar, Golf, Skiing
 
 ## Dave Zhang
-Some info
+Dave is a second year computer science and business student at UWO. He has experience in web and PHP development. Unfortunately due to an injury he had to stop playing for UWO's Men's Varsity Volleyball team. In his free time you can find him at the Western Recreation Centre playing basketball and volleyball in spite of his prior injuries.
