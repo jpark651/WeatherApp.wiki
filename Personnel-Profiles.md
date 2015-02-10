@@ -12,7 +12,7 @@ Some info
 Some info 
 
 ## Andy Wilmot
-Andy is a fourth year scientific computing and numerical methods student at UWO. He has experience in C++, Java, SQL and Unix. He is an avid guitar player that enjoys a day on the ski hills in the winter and a relaxing round of golf in the summer.
+Andy is a fourth year scientific computing and numerical methods student at UWO. He has experience in C++, Java, SQL and Unix as well as scientific modelling methods and numerical difference schemes. He is an avid guitar player that enjoys a day on the ski hills in the winter and a relaxing round of golf in the summer.
 
 ## Dave Zhang
 Dave is a second year computer science and business student at UWO. He has experience in web and PHP development. Unfortunately due to an injury he had to stop playing for UWO's Men's Varsity Volleyball team. In his free time you can find him at the Western Recreation Centre playing basketball and volleyball in spite of his prior injuries.
