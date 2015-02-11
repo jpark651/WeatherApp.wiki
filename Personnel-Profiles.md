@@ -9,7 +9,7 @@ Scott is a second year Statistics and Computer Science student at Western. He ha
 Some info
 
 ## Jon Parker
-Some info 
+Jon is a second year computer science student at UWO. He has experience developing software with C#, as well as with Java and TI-BASIC. He enjoys traveling abroad, mainly visiting the United States and Europe, and hopes to one day go to Antarctica to see all the penguins and snow it has to offer.
 
 ## Andy Wilmot
 Andy is a fourth year scientific computing and numerical methods student at UWO. He has experience in C++, Java, SQL and Unix as well as scientific modelling methods and numerical difference schemes. He is an avid guitar player that enjoys a day on the ski hills in the winter and a relaxing round of golf in the summer.
