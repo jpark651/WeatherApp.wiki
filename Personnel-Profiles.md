@@ -5,7 +5,7 @@ Zaihong is currently a second year student studying computer science at Western.
 Scott is a second year Statistics and Computer Science student at Western. He has experience with software development and software testing, primarily using Java and Python. He is interested in predictive analysis, The "Internet of Things", and Hockey. 
 
 ## Jannie On
-Jannie is a second year student studying computer science and business at Western University. She has a comprehensive background in Java and is hoping to become more familiar with C++. In her free time, you will either find her watching a movie, napping or eating.
+Jannie is a second year student studying computer science and business at Western University. She has a comprehensive background in Java and is hoping to become more familiar with C++. In her free time, you will either find her watching a movie, napping or eating. For this project, she will mainly be responsible for the design and implementation of the GUI.
 
 ## Jon Parker
 Jon is a second year computer science student at UWO. He has experience developing software with C#, as well as with Java and TI-BASIC. He enjoys traveling abroad, mainly visiting the United States and Europe, and hopes to one day go to Antarctica to see all the penguins and snow it has to offer.
