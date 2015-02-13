@@ -1,3 +1,37 @@
+# Base Functionality
+
+## Startup and Exit
+The user will be able to run the application by executing the command:
+> java –jar 19_WeatherApp.jar
+
+All dependencies will be contained within this JAR file.
+
+On initial startup, the user will be able to set their current location.
+
+The user will be able to quit the application at any time.
+
+The user's information (including configuration preferences) will persist between runs of the program.
+
+## Local Weather View
+The user will be able to change their current location, which will update all weather views to show the weather for the new location.
+
+The user will be able to view the current location, and the current weather for this location.
+
+The weather data included will be:
+* the temperature
+* the wind speed and direction
+* the air pressure
+* the humidity
+* the condition of the sky
+* an icon representing the sky condition
+* the expected minimum and maximum temperature
+* the time of sunrise and sunset
+
+The user will be able to select the units in which the weather is displayed.
+
+The user will be able to refresh the weather data. The time at which the weather data was last updated will always be shown.
+
+
 # Additional Components
 
 ## Short-term Forecast
