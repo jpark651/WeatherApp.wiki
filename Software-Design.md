@@ -1,3 +1,3 @@
 ## Screenshot of our UML Diagram
 
-![](http://i60.tinypic.com/6yfl1e.jpg)
+![](http://i62.tinypic.com/2wqd7gp.jpg)
