@@ -51,10 +51,12 @@ The weather data included will be:
 * an icon representing the sky condition
 * the expected minimum and maximum temperature
 
-## Precipitation
-Precipitation levels will be shown in the short-term and long-term forecasts.
+## Custom Weather View
+The user will be able to hide or remove information in the local weather view.
 
-The local weather view will include the expected amount of precipitation for the next 24 hours.
+The user will be able to reveal information that has been hidden or removed.
+
+The user's preferences will persist between program runs.
 
 ## My Locations
 The user will be able to add new locations to a list of locations, which can then be viewed by the user. Selecting a location from this list will change the current location, and the weather data for all views will be updated to the new city immediately.
